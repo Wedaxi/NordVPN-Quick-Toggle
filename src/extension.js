@@ -88,6 +88,7 @@ const NordVPNMenuToggle = GObject.registerClass(
       this.gicon = this.getGicon(NORDVPN_ICON_NAME);
       this.asyncHandler = new AsyncHandler();
       this._signalHandlers = [];
+      this.menu.actor.add_style_class_name('nordvpn-quick-toggle-menu');
 
       this.setHeader();
       this.setCountries();
